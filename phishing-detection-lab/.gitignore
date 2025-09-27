@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Secrets
+*.key
+*.pem
+.env
+
+# Data / screenshots
+sample_data/
+screenshots/
