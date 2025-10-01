@@ -1,16 +1,21 @@
 # Phishing-SOC
 Elite phishing detection & response lab demonstrating SOC playbooks, detection scripts, and correlation.  
-**Skills:** SOC triage, log parsing, alert correlation, incident response, threat hunting.
 
-Demonstrates hands-on SOC analyst skills suitable for recruiters and IR teams.
+**Skills:** 
+`SOC triage` 
+`log parsing` 
+`alert correlation` 
+`incident response` 
+`threat hunting`
 
 ## Quick links
-- Playbook: playbooks/Phishing-Playbook.md
-- Ethics: ETHICS.md
-- Repo demo: https://github.com/SecEngineerX/GhostSecLabs
+- Playbook: `playbooks/Phishing-Playbook.md`
+- Ethics:`ETHICS.md`
+- Repo demo: `https://github.com/SecEngineerX/GhostSecLabs`
 
 ## Summary
-This lab contains synthetic mailbox logs, parsing and correlation scripts, and an IR playbook for phishing investigation. All artifacts are for **educational and defensive** use only.
+This lab contains synthetic mailbox logs, parsing and correlation scripts, and an IR playbook for phishing investigation. 
+All artifacts are for **educational and defensive** use only.
 
 ## How to run (dev)
 1. Create venv: `python3 -m venv .venv && source .venv/bin/activate`

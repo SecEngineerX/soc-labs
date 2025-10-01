@@ -41,7 +41,7 @@ def main():
     lines = [make_entry(i) for i in range(args.count)]
     with open(args.out, "w") as f:
         f.writelines(lines)
-    print(f"Wrote {args.out}")
+        print(f"Wrote {args.out}")
 
 if __name__ == "__main__":
     main()
